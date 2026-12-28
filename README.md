@@ -7,7 +7,7 @@
 
 ### Software engineer. Complete systems and AI, from Buenos Aires
 
-<a href="https://www.linkedin.com/in/juancruzmenendez/"><img src="imagenes/red-linkedin.svg" width="44" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/juancmenendez_/"><img src="imagenes/red-instagram.svg" width="44" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://x.com/JSMC_One_"><img src="imagenes/red-x.svg" width="44" alt="X"></a>
+<a href="https://www.linkedin.com/in/juancruzmenendez/"><img src="imagenes/red-linkedin.svg" width="44" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/juanmenendezdev/"><img src="imagenes/red-instagram.svg" width="44" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://x.com/JSMC_One_"><img src="imagenes/red-x.svg" width="44" alt="X"></a>
 
 **[See the dots move →](https://menendezjuan.github.io)**
 
